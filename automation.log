@@ -1,0 +1,710 @@
+2025-07-31 22:22:22,993 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 22:22:22,994 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 22:22:22,998 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:22:25,973 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:22:25,982 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:23:02,450 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:23:02] "GET / HTTP/1.1" 200 -
+2025-07-31 22:23:02,970 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:23:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-31 22:23:06,760 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:23:06] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 22:24:02,930 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:02] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:17,865 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:17] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:19,954 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:19] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:20,412 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:20] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:34,066 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 22:24:34,067 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 22:24:34,070 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:24:36,207 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:24:36,217 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:24:44,397 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:44] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:50,584 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:50] "GET / HTTP/1.1" 200 -
+2025-07-31 22:24:53,505 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:24:53] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 22:26:43,701 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:26:43] "GET / HTTP/1.1" 200 -
+2025-07-31 22:27:59,089 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 22:27:59,089 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 22:27:59,093 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:28:01,694 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:28:01,704 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:28:02,714 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:28:02] "GET / HTTP/1.1" 200 -
+2025-07-31 22:28:19,802 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:28:19] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 22:28:20,266 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:28:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-31 22:28:25,600 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:28:25] "GET / HTTP/1.1" 200 -
+2025-07-31 22:28:25,761 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:28:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-31 22:30:23,814 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\updated.py', reloading
+2025-07-31 22:30:24,030 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:30:27,065 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:30:27,070 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:30:32,636 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\updated.py', reloading
+2025-07-31 22:30:32,833 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:30:35,333 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:30:35,338 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:30:43,503 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 22:30:43,503 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 22:30:43,505 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:30:45,438 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:30:45,443 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:31:13,748 - ERROR - __main__ - dashboard.html not found. Current directory files: ['.env', '.vscode', 'automation.log', 'config.py', 'dashoard.html', 'gemini_mcp_client.py', 'main.js', 'mcp_client.py', 'mcp_server.js', 'node_modules', 'package-lock.json', 'package.json', 'public', 'quick-fix.js', 'requirements.txt', 'screenshot-1753475988569.png', 'screenshot-1753476147797.png', 'screenshot-1753477547766.png', 'screenshot-1753603959519.png', 'screenshot-1753606712699.png', 'screenshot-1753609754934.png', 'screenshot-1753874609201.png', 'screenshot-1753875368486.png', 'screenshot-1753875832994.png', 'screenshot-1753959491137.png', 'screenshot-1753959656800.png', 'screenshot-1753959740409.png', 'screenshot-1753959743783.png', 'screenshot-1753960764096.png', 'screenshot-1753960831081.png', 'screenshot-1753960876152.png', 'screenshot-1753960878239.png', 'screenshot-1753960881651.png', 'screenshot-1753969401216.png', 'screenshot-1753969442161.png', 'screenshot-1753971786239.png', 'test_openai.js', 'test_request.json', 'updated.py', '__pycache__']
+2025-07-31 22:31:13,750 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:31:13] "GET / HTTP/1.1" 200 -
+2025-07-31 22:31:35,887 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000167CAA8C1A0>
+2025-07-31 22:31:35,888 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x00000167CABDA1B0>, 821266.4721036)])']
+connector: <aiohttp.connector.TCPConnector object at 0x00000167CA809E80>
+2025-07-31 22:31:35,897 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:31:35] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 22:34:00,849 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:34:00] "GET / HTTP/1.1" 200 -
+2025-07-31 22:54:55,224 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 22:54:55,225 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 22:54:55,227 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 22:54:57,339 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 22:54:57,358 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 22:55:03,779 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:55:03] "GET / HTTP/1.1" 200 -
+2025-07-31 22:55:03,780 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:55:03] "GET / HTTP/1.1" 200 -
+2025-07-31 22:55:04,136 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:55:04] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 22:55:15,791 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000011E19A7F4D0>
+2025-07-31 22:55:15,792 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000011E19D513D0>, 822686.4697152)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000011E19A7FD90>
+2025-07-31 22:55:15,796 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 22:55:15] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:00:31,864 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\gemini_mcp_client.py', reloading
+2025-07-31 23:00:34,072 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:00:37,004 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:00:37,009 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:02:37,714 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:02:37,714 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:02:37,717 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:02:39,733 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:02:39,740 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:02:48,410 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:02:48] "GET / HTTP/1.1" 200 -
+2025-07-31 23:02:48,667 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:02:48] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:03:03,787 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001EA9208F390>
+2025-07-31 23:03:03,790 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001EA92356B10>, 823154.4466274)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001EA9208F4D0>
+2025-07-31 23:03:03,800 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:03:03] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:06:44,360 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\gemini_mcp_client.py', reloading
+2025-07-31 23:06:46,611 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:06:49,956 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:06:49,999 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:06:50,008 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:07:09,805 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\updated.py', reloading
+2025-07-31 23:07:10,013 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:07:12,233 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:07:12,273 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:07:12,279 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:07:39,661 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:07:39,723 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:07:39,723 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:07:39,725 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:07:41,843 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:07:41,889 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:07:41,895 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:08:12,908 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:08:12] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:08:13,196 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:08:13] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:08:18,196 - INFO - __main__ - 🚀 Executing automation command: login with admin@styleshop.com and admin123
+2025-07-31 23:08:18,197 - INFO - gemini_mcp_client - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:08:18,198 - INFO - gemini_mcp_client - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-07-31 23:08:21,974 - INFO - gemini_mcp_client - ✅ Generated 8 actions
+2025-07-31 23:08:21,975 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 1)
+2025-07-31 23:08:22,196 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:22,248 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 1 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:23,254 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 2)
+2025-07-31 23:08:23,257 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:23,257 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 2 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:25,271 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 3)
+2025-07-31 23:08:25,280 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:25,281 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 3 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:25,283 - ERROR - gemini_mcp_client - ❌ Request processing failed: Failed to connect to MCP server after 3 attempts due to server response error: 406 - Server returned status 406
+2025-07-31 23:08:25,299 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001CDED1A3390>
+2025-07-31 23:08:25,300 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001CDED333890>, 823475.9717646)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001CDED1A34D0>
+2025-07-31 23:08:25,303 - INFO - __main__ - ✅ Command completed in 7106.2ms
+2025-07-31 23:08:25,315 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:08:25] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:08:37,477 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:08:37] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:08:45,424 - INFO - __main__ - 🚀 Executing automation command: login with admin@styleshop.com and admin123
+2025-07-31 23:08:45,426 - INFO - gemini_mcp_client - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:08:45,427 - INFO - gemini_mcp_client - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-07-31 23:08:48,928 - INFO - gemini_mcp_client - ✅ Generated 8 actions
+2025-07-31 23:08:48,928 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 1)
+2025-07-31 23:08:48,933 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:48,935 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 1 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:49,938 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 2)
+2025-07-31 23:08:49,941 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:49,942 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 2 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:51,954 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 3)
+2025-07-31 23:08:51,956 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:51,956 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 3 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:08:51,957 - ERROR - gemini_mcp_client - ❌ Request processing failed: Failed to connect to MCP server after 3 attempts due to server response error: 406 - Server returned status 406
+2025-07-31 23:08:51,994 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001CDED1A3750>
+2025-07-31 23:08:51,995 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001CDED336C30>, 823502.6477478)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001CDED1A3390>
+2025-07-31 23:08:51,995 - INFO - __main__ - ✅ Command completed in 6569.9ms
+2025-07-31 23:08:51,996 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:08:51] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:08:56,121 - INFO - __main__ - 🚀 Executing automation command: go to google.com and search for playwright automation
+2025-07-31 23:08:56,122 - INFO - gemini_mcp_client - 🚀 Processing request: 'go to google.com and search for playwright automation'
+2025-07-31 23:08:56,123 - INFO - gemini_mcp_client - 🤖 Generating action plan for: go to google.com and search for playwright automation
+2025-07-31 23:08:59,193 - INFO - gemini_mcp_client - ✅ Generated 5 actions
+2025-07-31 23:08:59,194 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 1)
+2025-07-31 23:08:59,198 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:08:59,198 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 1 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:09:00,202 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 2)
+2025-07-31 23:09:00,207 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:09:00,207 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 2 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:09:02,222 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 3)
+2025-07-31 23:09:02,229 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:09:02,230 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 3 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:09:02,231 - ERROR - gemini_mcp_client - ❌ Request processing failed: Failed to connect to MCP server after 3 attempts due to server response error: 406 - Server returned status 406
+2025-07-31 23:09:02,238 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001CDED1A39D0>
+2025-07-31 23:09:02,242 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001CDED336090>, 823512.9204355)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001CDED1A3890>
+2025-07-31 23:09:02,244 - INFO - __main__ - ✅ Command completed in 6122.3ms
+2025-07-31 23:09:02,246 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:09:02] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:11:16,484 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:11:16,543 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:11:16,543 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:11:16,545 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:11:18,462 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:11:18,498 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:11:18,502 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:11:34,430 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:11:34] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:11:34,719 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:11:34] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:11:42,294 - INFO - __main__ - 🚀 Executing automation command: login with admin@styleshop.com and admin123
+2025-07-31 23:11:42,295 - INFO - gemini_mcp_client - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:11:42,296 - INFO - gemini_mcp_client - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-07-31 23:11:48,841 - INFO - gemini_mcp_client - ✅ Generated 9 actions
+2025-07-31 23:11:48,843 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 1)
+2025-07-31 23:11:48,912 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:11:48,913 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 1 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:11:49,923 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 2)
+2025-07-31 23:11:49,929 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:11:49,930 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 2 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:11:51,939 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 3)
+2025-07-31 23:11:51,945 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:11:51,946 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 3 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:11:51,947 - ERROR - gemini_mcp_client - ❌ Request processing failed: Failed to connect to MCP server after 3 attempts due to server response error: 406 - Server returned status 406
+2025-07-31 23:11:51,958 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001F996923390>
+2025-07-31 23:11:51,959 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001F996AF7AD0>, 823682.6368054)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001F9969239D0>
+2025-07-31 23:11:51,961 - INFO - __main__ - ✅ Command completed in 9666.0ms
+2025-07-31 23:11:51,963 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:11:51] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:15:02,864 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:15:02,979 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:15:02,979 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:15:02,981 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:15:05,162 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:15:05,228 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:15:05,233 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:15:07,511 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:15:07] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:15:07,832 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:15:07] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:15:10,525 - INFO - __main__ - 🚀 Executing automation command: login with admin@styleshop.com and admin123
+2025-07-31 23:15:10,542 - INFO - gemini_mcp_client - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:15:10,543 - INFO - gemini_mcp_client - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-07-31 23:15:19,463 - INFO - gemini_mcp_client - ✅ Generated 8 actions
+2025-07-31 23:15:19,464 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 1)
+2025-07-31 23:15:19,490 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:15:19,491 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 1 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:15:20,495 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 2)
+2025-07-31 23:15:20,498 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:15:20,499 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 2 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:15:22,511 - INFO - gemini_mcp_client - 🔗 Attempting to connect to MCP server (attempt 3)
+2025-07-31 23:15:22,518 - ERROR - gemini_mcp_client - ❌ MCP server returned status 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-07-31 23:15:22,519 - WARNING - gemini_mcp_client - ⚠️ MCP connection attempt 3 failed: ClientResponseError: 406 - Server returned status 406
+2025-07-31 23:15:22,520 - ERROR - gemini_mcp_client - ❌ Request processing failed: Failed to connect to MCP server after 3 attempts due to server response error: 406 - Server returned status 406
+2025-07-31 23:15:22,533 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001385C183390>
+2025-07-31 23:15:22,534 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001385C2FF950>, 823893.2093203)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001385C1839D0>
+2025-07-31 23:15:22,537 - INFO - __main__ - ✅ Command completed in 11997.2ms
+2025-07-31 23:15:22,541 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:15:22] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:19:35,615 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\orchestrator.py', reloading
+2025-07-31 23:19:38,417 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:19:44,136 - INFO - __main__ - ✅ Orchestrator initialized successfully
+2025-07-31 23:19:44,211 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:19:44,218 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:19:53,015 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\updated.py', reloading
+2025-07-31 23:19:53,247 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:20:06,137 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 08:24:36,747 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:24:36,854 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 08:24:36,861 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 08:24:40,714 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-01 08:24:43,452 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:24:43,493 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 08:24:43,499 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 08:25:06,521 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:25:06,582 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 08:25:06,625 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 08:25:06,629 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 08:25:08,855 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:25:08,954 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 08:25:08,977 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 08:25:17,249 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:25:17] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 08:25:17,932 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:25:17] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 08:25:24,194 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:25:24] "OPTIONS /api/execute HTTP/1.1" 200 -
+2025-08-01 08:25:24,504 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:25:24,505 - INFO - orchestrator - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 08:25:29,927 - INFO - orchestrator - ✅ Generated 9 actions
+2025-08-01 08:25:29,929 - INFO - orchestrator - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:25:30,327 - WARNING - orchestrator - ⚠️ MCP connection attempt 1 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:25:31,331 - INFO - orchestrator - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:25:31,346 - WARNING - orchestrator - ⚠️ MCP connection attempt 2 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:25:33,360 - INFO - orchestrator - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:25:33,365 - WARNING - orchestrator - ⚠️ MCP connection attempt 3 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:25:33,365 - ERROR - orchestrator - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:25:33,376 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001AA617BBC50>
+2025-08-01 08:25:33,377 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001AA619CBFB0>, 856906.4734258)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001AA617BBED0>
+2025-08-01 08:25:33,386 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:25:33] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 08:30:38,129 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 08:30:38,130 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 08:30:40,305 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 08:30:40,306 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:30:40,329 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:41,332 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:30:41,345 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:43,352 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:30:43,364 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:43,372 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:43,398 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000018C53227CB0>
+2025-08-01 08:30:43,400 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000018C53341070>, 857216.4723207)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000018C53227B60>
+2025-08-01 08:30:43,406 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:30:43,407 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 08:30:47,265 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 08:30:47,267 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:30:47,284 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:48,294 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:30:48,314 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:50,332 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:30:50,343 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:50,346 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 406: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 08:30:50,359 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000018C53321810>
+2025-08-01 08:30:50,361 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000018C533410D0>, 857223.4510887)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000018C533216D0>
+2025-08-01 08:52:13,956 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 08:52:13,957 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 08:52:16,183 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 08:52:16,184 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:52:16,222 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:17,244 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:52:17,252 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:19,260 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:52:19,268 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:19,269 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:19,302 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001E311A397F0>
+2025-08-01 08:52:19,304 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001E311A75070>, 858512.3760926)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001E31194FCB0>
+2025-08-01 08:52:19,313 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:52:19,314 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 08:52:23,238 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 08:52:23,239 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:52:23,249 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:24,256 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:52:24,264 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:26,271 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:52:26,274 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:26,276 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:52:26,280 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001E311A516D0>
+2025-08-01 08:52:26,281 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001E311A750D0>, 858519.3826845)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001E311A51310>
+2025-08-01 08:55:23,380 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 08:55:23,381 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 08:55:25,801 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 08:55:25,803 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:55:25,873 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:26,885 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:55:26,915 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:28,927 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:55:28,955 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:29,056 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:29,070 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000016A2B9CD7F0>
+2025-08-01 08:55:29,071 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000016A2BA0D010>, 858702.063899)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000016A2B8DFCB0>
+2025-08-01 08:55:29,103 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:55:29,119 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 08:55:33,209 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 08:55:33,212 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:55:33,260 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:34,272 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:55:34,302 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:36,305 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:55:36,349 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:36,352 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: MCP server error 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /</pre>
+</body>
+</html>
+
+2025-08-01 08:55:36,359 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000016A2B9E5450>
+2025-08-01 08:55:36,360 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000016A2BA0D070>, 858709.4580259)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000016A2B9E5090>
+2025-08-01 08:58:56,453 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 08:58:56,454 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 08:58:58,625 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 08:58:58,627 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:58:58,654 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:58:59,657 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:58:59,668 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:01,677 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:59:01,691 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:01,693 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:01,715 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001612A937CB0>
+2025-08-01 08:59:01,716 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001612AA55010>, 858914.7993292)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001612A937B60>
+2025-08-01 08:59:01,719 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:59:01,720 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 08:59:05,690 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 08:59:05,694 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 08:59:05,723 - WARNING - __main__ - ⚠️ MCP connection attempt 1 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:06,728 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 2)
+2025-08-01 08:59:06,748 - WARNING - __main__ - ⚠️ MCP connection attempt 2 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:08,759 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 3)
+2025-08-01 08:59:08,773 - WARNING - __main__ - ⚠️ MCP connection attempt 3 failed: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:08,774 - ERROR - __main__ - ❌ Request processing failed: Failed to connect after 3 attempts: 200, message='Attempt to decode JSON with unexpected mimetype: text/event-stream', url='http://localhost:3333/mcp'
+2025-08-01 08:59:08,788 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001612AA316D0>
+2025-08-01 08:59:08,794 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001612AA55070>, 858921.8813404)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001612AA31310>
+2025-08-01 09:01:16,253 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 09:01:16,254 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 09:01:18,408 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 09:01:18,410 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:01:18,442 - INFO - __main__ - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:01:18,444 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 09:01:18,455 - INFO - __main__ - ✅ Request completed in 2202.4ms - Success: False
+2025-08-01 09:01:18,467 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 09:01:18,469 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 09:01:22,269 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 09:01:22,271 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:01:22,288 - INFO - __main__ - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:01:22,290 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-01 09:01:22,299 - INFO - __main__ - ✅ Request completed in 3831.4ms - Success: False
+2025-08-01 09:04:18,325 - ERROR - __main__ - ❌ GEMINI_API_KEY not found. Orchestrator cannot be initialized.
+2025-08-01 09:04:18,547 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 09:04:18,548 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 09:04:18,558 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:04:22,159 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:04:22,195 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:04:22,209 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:04:23,549 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:04:23] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 09:04:24,109 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:04:24] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 09:04:28,283 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:04:28] "OPTIONS /api/execute HTTP/1.1" 200 -
+2025-08-01 09:04:28,560 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 09:04:28,574 - INFO - orchestrator - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 09:04:33,637 - INFO - orchestrator - ✅ Generated 9 actions
+2025-08-01 09:04:33,638 - INFO - orchestrator - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:04:33,649 - INFO - orchestrator - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:04:33,649 - INFO - orchestrator - 🎬 Executing 9 actions via MCP
+2025-08-01 09:04:33,653 - INFO - orchestrator - ✅ Request completed in 5093.5ms - Success: False
+2025-08-01 09:04:33,657 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:04:33] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 09:36:17,315 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\orchestrator.py', reloading
+2025-08-01 09:36:19,547 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:36:23,974 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:36:24,065 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:36:24,081 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:38:00,039 - INFO - __main__ - 🏁 Starting Playwright MCP Orchestrator tests...
+2025-08-01 09:38:00,043 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 09:38:00,044 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 09:38:02,408 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 09:38:02,408 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:38:02,415 - INFO - __main__ - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:38:02,416 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 09:38:02,418 - ERROR - __main__ - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 09:38:02,419 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'MCP server HTTP error: 400', 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 09:38:03,432 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 09:38:03,434 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 09:38:07,232 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 09:38:07,233 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:38:07,251 - INFO - __main__ - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:38:07,253 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-01 09:38:07,263 - ERROR - __main__ - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 09:38:07,266 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'MCP server HTTP error: 400', 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 09:38:07,294 - INFO - __main__ - 🏁 All tests completed!
+2025-08-01 09:38:26,798 - ERROR - __main__ - ❌ GEMINI_API_KEY not found. Orchestrator cannot be initialized.
+2025-08-01 09:38:26,854 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 09:38:26,855 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 09:38:26,858 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:38:31,213 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:38:31,245 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:38:31,250 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:38:39,436 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:38:39] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 09:38:40,030 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:38:40] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 09:38:44,999 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:38:44] "OPTIONS /api/execute HTTP/1.1" 200 -
+2025-08-01 09:38:45,311 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 09:38:45,312 - INFO - orchestrator - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 09:38:49,285 - INFO - orchestrator - ✅ Generated 9 actions
+2025-08-01 09:38:49,286 - INFO - orchestrator - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:38:49,314 - INFO - orchestrator - ✅ MCP server initialized successfully at http://localhost:3333/mcp
+2025-08-01 09:38:49,318 - INFO - orchestrator - 🎬 Executing 9 actions via MCP
+2025-08-01 09:38:49,328 - ERROR - orchestrator - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 09:38:49,329 - WARNING - orchestrator - ⚠️ Request failed - Details: {'success': False, 'error': 'MCP server HTTP error: 400', 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 09:38:49,368 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:38:49] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 09:42:21,853 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-01 09:42:24,143 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:56:02,900 - INFO - __main__ - 🏁 Starting Playwright MCP Orchestrator tests...
+2025-08-01 09:56:02,908 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password'
+2025-08-01 09:56:02,908 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password
+2025-08-01 09:56:07,160 - INFO - __main__ - ✅ Generated 7 actions
+2025-08-01 09:56:07,161 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:56:07,172 - INFO - __main__ - ✅ MCP session initialized with ID from header: cfdc0620-9e28-443a-99eb-c8a2ee16bda8
+2025-08-01 09:56:07,173 - INFO - __main__ - ✅ MCP client initialized successfully
+2025-08-01 09:56:07,173 - INFO - __main__ - 🎬 Executing 7 actions via MCP
+2025-08-01 09:57:07,895 - ERROR - __main__ - ❌ Action execution error: 
+2025-08-01 09:57:07,956 - ERROR - __main__ - ❌ Traceback: Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\client_reqrep.py", line 532, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\streams.py", line 672, in read
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 186, in execute_actions
+    async with self.session.post(mcp_endpoint, json=payload, headers=headers) as response:
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\client.py", line 1488, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\client.py", line 748, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\client_reqrep.py", line 527, in start
+    with self._timer:
+         ^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\aiohttp\helpers.py", line 685, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+
+2025-08-01 09:57:07,964 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'Action execution failed', 'details': '', 'traceback': 'Traceback (most recent call last):\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client_reqrep.py", line 532, in start\n    message, payload = await protocol.read()  # type: ignore[union-attr]\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\streams.py", line 672, in read\n    await self._waiter\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File "D:\\playwright-mcp-automation\\orchestrator.py", line 186, in execute_actions\n    async with self.session.post(mcp_endpoint, json=payload, headers=headers) as response:\n               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client.py", line 1488, in __aenter__\n    self._resp: _RetType = await self._coro\n                           ^^^^^^^^^^^^^^^^\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client.py", line 770, in _request\n    resp = await handler(req)\n           ^^^^^^^^^^^^^^^^^^\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client.py", line 748, in _connect_and_send_request\n    await resp.start(conn)\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client_reqrep.py", line 527, in start\n    with self._timer:\n         ^^^^^^^^^^^\n  File "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\helpers.py", line 685, in __exit__\n    raise asyncio.TimeoutError from exc_val\nTimeoutError\n'}
+2025-08-01 09:57:09,971 - INFO - __main__ - 🚀 Processing request: 'take a screenshot'
+2025-08-01 09:57:09,971 - INFO - __main__ - 🤖 Generating action plan for: take a screenshot
+2025-08-01 09:57:10,879 - INFO - __main__ - ✅ Generated 1 actions
+2025-08-01 09:57:10,880 - INFO - __main__ - 🔗 Connecting to MCP server (attempt 1)
+2025-08-01 09:57:10,898 - INFO - __main__ - ✅ MCP session initialized with ID from header: 6a7bebf3-a8af-429d-bc67-da6e54739089
+2025-08-01 09:57:10,905 - INFO - __main__ - ✅ MCP client initialized successfully
+2025-08-01 09:57:10,906 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 09:57:12,445 - INFO - __main__ - 📥 Received streaming response (379 chars)
+2025-08-01 09:57:12,446 - INFO - __main__ - ✅ Parsed action result: {'success': True, 'message': 'All actions completed successfully.', 'currentUrl': 'about:blank', 'currentTitle': '', 'results': [{'action': 'take_screenshot', 'screenshotPath': 'screenshot-1754022431754.png'}]}
+2025-08-01 09:57:12,446 - INFO - __main__ - ✅ Request completed successfully in 2475.1ms
+2025-08-01 09:57:12,447 - INFO - __main__ - 🏁 All tests completed!

@@ -1,0 +1,829 @@
+2025-08-01 09:42:36,671 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 09:42:36,674 - ERROR - __main__ - ❌ GEMINI_API_KEY not found. Set it as environment variable.
+2025-08-01 09:42:36,675 - ERROR - __main__ - ❌ Cannot start app - orchestrator initialization failed
+2025-08-01 09:45:05,251 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 09:45:05,252 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:45:05,252 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 09:45:05,313 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 09:45:05,332 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 09:45:05,335 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:45:07,480 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 09:45:07,480 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:45:07,480 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 09:45:07,521 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:45:07,528 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:45:16,327 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:16] "GET / HTTP/1.1" 200 -
+2025-08-01 09:45:16,395 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:16] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 09:45:16,632 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-01 09:45:28,676 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:28] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 09:45:28,798 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:28] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 09:45:34,366 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password
+2025-08-01 09:45:34,368 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password'
+2025-08-01 09:45:34,369 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password
+2025-08-01 09:45:38,971 - INFO - __main__ - ✅ Generated 7 actions
+2025-08-01 09:45:38,972 - INFO - __main__ - 🔗 Initializing MCP session (attempt 1)
+2025-08-01 09:45:38,982 - INFO - __main__ - ✅ Session initialized, generated ID: session-1754021738
+2025-08-01 09:45:38,986 - INFO - __main__ - 🎬 Executing 7 actions with session session-1754021738
+2025-08-01 09:45:38,990 - INFO - __main__ - 📊 Response status: 400
+2025-08-01 09:45:38,991 - ERROR - __main__ - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 09:45:38,993 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'MCP server error: Bad Request: No valid session ID provided or invalid initialization request.', 'error_code': -32000, 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 09:45:38,999 - INFO - __main__ - 📊 API result - Success: False
+2025-08-01 09:45:39,001 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:45:39] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 09:52:57,580 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\orchestrator.py', reloading
+2025-08-01 09:52:59,846 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:53:03,686 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 09:53:03,686 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:53:03,686 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 09:53:03,746 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:53:03,753 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:55:58,442 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\orchestrator.py', reloading
+2025-08-01 09:55:58,847 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 09:56:01,929 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 09:56:01,930 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 09:56:01,930 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 09:56:01,966 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 09:56:01,971 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 09:56:16,640 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:56:16] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 09:56:16,832 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:56:16] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 09:56:21,922 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 09:56:21,925 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 09:56:21,925 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 09:56:26,120 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 09:56:26,121 - INFO - __main__ - 🔗 Initializing MCP session (attempt 1)
+2025-08-01 09:56:26,133 - INFO - __main__ - ✅ Session initialized, generated ID: session-1754022386
+2025-08-01 09:56:26,139 - INFO - __main__ - 🎬 Executing 9 actions with session session-1754022386
+2025-08-01 09:56:26,144 - INFO - __main__ - 📊 Response status: 400
+2025-08-01 09:56:26,148 - ERROR - __main__ - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 09:56:26,149 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'MCP server error: Bad Request: No valid session ID provided or invalid initialization request.', 'error_code': -32000, 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 09:56:26,153 - INFO - __main__ - 📊 API result - Success: False
+2025-08-01 09:56:26,155 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 09:56:26] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:03:10,714 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-01 10:03:13,491 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:03:30,784 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:03:30,786 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:03:30,787 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:03:30,929 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 10:03:30,930 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 10:03:30,935 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:03:33,903 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:03:33,904 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:03:33,905 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:03:33,973 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 10:03:33,987 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 10:03:38,269 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:03:38] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 10:03:38,409 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:03:38] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 10:03:38,554 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:03:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-01 10:03:42,475 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 10:03:42,578 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 10:03:42,581 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 10:03:43,040 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 21
+}
+]
+2025-08-01 10:03:43,056 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:03:43,057 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:03:43,064 - INFO - __main__ - 📊 Response status: 400
+2025-08-01 10:03:43,066 - ERROR - __main__ - ❌ HTTP error 400: {"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}
+2025-08-01 10:03:43,068 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'HTTP 400: Bad Request', 'details': '{"jsonrpc":"2.0","error":{"code":-32000,"message":"Bad Request: No valid session ID provided or invalid initialization request."},"id":null}'}
+2025-08-01 10:03:43,074 - INFO - __main__ - 📊 API result - Success: False
+2025-08-01 10:03:43,075 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:03:43] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:09:52,159 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-01 10:11:13,260 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:11:13,260 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:11:13,260 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:11:13,348 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 10:11:13,348 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 10:11:13,351 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:11:15,289 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:11:15,289 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:11:15,290 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:11:15,324 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 10:11:15,329 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 10:11:19,186 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:11:19] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 10:11:19,291 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:11:19] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 10:11:25,438 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 10:11:25,440 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 10:11:25,440 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 10:11:30,435 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 10:11:30,435 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:11:30,609 - ERROR - __main__ - ❌ MCP session initialization failed: Failed to initialize MCP session: 406 - {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 10:11:30,641 - ERROR - __main__ - ❌ Request processing failed: Failed to initialize MCP session: 406 - {"jsonrpc":"2.0","error":{"code":-32000,"message":"Not Acceptable: Client must accept both application/json and text/event-stream"},"id":null}
+2025-08-01 10:11:30,641 - ERROR - asyncio - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001E581D6A5D0>
+2025-08-01 10:11:30,642 - ERROR - asyncio - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001E581D37AD0>, 863263.7178476)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001E581D6A210>
+2025-08-01 10:11:30,644 - INFO - __main__ - 📊 API result - Success: False
+2025-08-01 10:11:30,645 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:11:30] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:15:24,912 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-01 10:15:27,187 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:15:29,836 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:15:29,836 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:15:29,837 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:15:29,870 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 10:15:29,875 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 10:16:01,956 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:16:01,957 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:16:01,957 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:16:02,011 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 10:16:02,011 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 10:16:02,013 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:16:03,955 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:16:03,955 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:16:03,955 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:16:03,988 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 10:16:03,993 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 10:16:08,760 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:16:08] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 10:16:08,893 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:16:08] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 10:16:14,022 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 10:16:14,024 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 10:16:14,024 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 10:16:19,013 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-01 10:16:19,014 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:16:19,092 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:16:19,093 - INFO - __main__ - ✅ Session ID from response header: b73c5b96-bb45-4ca1-898e-26cf3aff6a05
+2025-08-01 10:16:19,094 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:16:19,094 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-01 10:16:29,843 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:16:29,844 - INFO - __main__ - ✅ Request completed successfully in 15820.2ms
+2025-08-01 10:16:29,846 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:16:29,847 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:16:29] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:17:08,627 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password
+2025-08-01 10:17:08,628 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password'
+2025-08-01 10:17:08,628 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password
+2025-08-01 10:17:08,957 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 55
+}
+]
+2025-08-01 10:17:08,958 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:17:08,964 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:17:08,966 - INFO - __main__ - ✅ Session ID from response header: e2abdff2-a9d4-4ed0-b007-65b40234d2f3
+2025-08-01 10:17:08,970 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:17:08,970 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:17:10,426 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:17:10,428 - INFO - __main__ - ✅ Request completed successfully in 1799.7ms
+2025-08-01 10:17:10,430 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:17:10,430 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:17:10] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:18:19,712 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:18:19,712 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:18:19,712 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:18:19,764 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 10:18:19,765 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 10:18:19,768 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 10:18:21,822 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-01 10:18:21,822 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 10:18:21,823 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-01 10:18:21,853 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 10:18:21,859 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 10:18:25,982 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:18:25] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 10:18:26,064 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:18:26] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 10:18:32,018 - INFO - __main__ - 🎯 API executing prompt: search for dresses and add first item to cart
+2025-08-01 10:18:32,020 - INFO - __main__ - 🚀 Processing request: 'search for dresses and add first item to cart'
+2025-08-01 10:18:32,021 - INFO - __main__ - 🤖 Generating action plan for: search for dresses and add first item to cart
+2025-08-01 10:18:32,468 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 31
+}
+]
+2025-08-01 10:18:32,590 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:18:32,629 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:18:32,629 - INFO - __main__ - ✅ Session ID from response header: 4ac3fb02-adb5-4ae8-9b26-f26ab8d115bf
+2025-08-01 10:18:32,630 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:18:32,630 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:18:33,981 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:18:33,982 - INFO - __main__ - ✅ Request completed successfully in 1961.9ms
+2025-08-01 10:18:33,988 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:18:33,989 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:18:33] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:18:40,312 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 10:18:40,314 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 10:18:40,314 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 10:18:40,621 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 23
+}
+]
+2025-08-01 10:18:40,628 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:18:40,663 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:18:40,664 - INFO - __main__ - ✅ Session ID from response header: 689a001f-82a1-4fa6-9254-bb0d75847699
+2025-08-01 10:18:40,664 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:18:40,666 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:18:42,656 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:18:42,656 - INFO - __main__ - ✅ Request completed successfully in 2342.5ms
+2025-08-01 10:18:42,659 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:18:42,659 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:18:42] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:18:53,513 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password
+2025-08-01 10:18:53,515 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password'
+2025-08-01 10:18:53,515 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password
+2025-08-01 10:18:53,844 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 10
+}
+]
+2025-08-01 10:18:53,849 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:18:53,872 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:18:53,873 - INFO - __main__ - ✅ Session ID from response header: 1ea4e87e-388e-4c26-9c19-e5522124bfbe
+2025-08-01 10:18:53,873 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:18:53,874 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:18:55,807 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:18:55,808 - INFO - __main__ - ✅ Request completed successfully in 2293.0ms
+2025-08-01 10:18:55,810 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:18:55,811 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:18:55] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 10:19:14,381 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-01 10:19:14,382 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 10:19:14,383 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-01 10:19:14,685 - ERROR - __main__ - ❌ Action plan generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 49
+}
+]
+2025-08-01 10:19:14,687 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-01 10:19:14,691 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-01 10:19:14,692 - INFO - __main__ - ✅ Session ID from response header: 5759904a-37bf-48b2-a168-3a471f941771
+2025-08-01 10:19:14,693 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-01 10:19:14,694 - INFO - __main__ - 🎬 Executing 1 actions via MCP
+2025-08-01 10:19:16,137 - INFO - __main__ - 📊 Response status: 200
+2025-08-01 10:19:16,138 - INFO - __main__ - ✅ Request completed successfully in 1755.5ms
+2025-08-01 10:19:16,140 - INFO - __main__ - 📊 API result - Success: True
+2025-08-01 10:19:16,141 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 10:19:16] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:07:44,105 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:07:44,114 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:07:44,114 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:07:44,303 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 10:07:44,304 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 10:07:44,308 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 10:07:47,289 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:07:47,289 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:07:47,289 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:07:47,330 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 10:07:47,341 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 10:07:56,744 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:07:56] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 10:07:58,120 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:07:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-03 10:07:58,406 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:07:58] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:08:32,156 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:08:32] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 10:08:34,198 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:08:34] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:08:34,970 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:08:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-03 10:08:39,587 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123
+2025-08-03 10:08:39,589 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-03 10:08:39,589 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123
+2025-08-03 10:08:45,411 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-03 10:08:45,411 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:08:45,689 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:08:45,690 - INFO - __main__ - ✅ Session ID from response header: c11051a5-1926-41fd-a971-84658ccfca1f
+2025-08-03 10:08:45,693 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:08:45,694 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-03 10:09:02,697 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:09:02,706 - INFO - __main__ - ✅ Request completed successfully in 23117.6ms
+2025-08-03 10:09:02,715 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:09:02,716 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:09:02] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:10:01,329 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:10:01,330 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:10:01,330 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:10:01,390 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 10:10:01,390 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 10:10:01,393 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 10:10:03,625 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:10:03,626 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:10:03,626 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:10:03,660 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 10:10:03,667 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 10:10:25,120 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:10:25] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 10:10:25,300 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:10:25] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:10:25,472 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:10:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-03 10:10:31,611 - INFO - __main__ - 🎯 API executing prompt: search for dresses and add first item to cart
+2025-08-03 10:10:31,613 - INFO - __main__ - 🚀 Processing request: 'search for dresses and add first item to cart'
+2025-08-03 10:10:31,613 - INFO - __main__ - 🤖 Generating action plan for: search for dresses and add first item to cart
+2025-08-03 10:10:35,697 - INFO - __main__ - ✅ Generated 6 actions
+2025-08-03 10:10:35,698 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:10:35,991 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:10:35,992 - INFO - __main__ - ✅ Session ID from response header: 5cf939d0-b77d-4de4-91b0-640068feefd7
+2025-08-03 10:10:35,994 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:10:35,995 - INFO - __main__ - 🎬 Executing 6 actions via MCP
+2025-08-03 10:10:42,360 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:10:42,375 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'message': "Action failed: page.waitForSelector: Target page, context or browser has been closed\nCall log:\n\x1b[2m  - waiting for locator('#searchInput') to be visible\x1b[22m\n", 'current_url': '', 'current_title': '', 'results': []}
+2025-08-03 10:10:42,384 - INFO - __main__ - 📊 API result - Success: False
+2025-08-03 10:10:42,386 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:10:42] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:11:05,237 - INFO - __main__ - 🎯 API executing prompt: go to google.com and search for playwright automation
+2025-08-03 10:11:05,239 - INFO - __main__ - 🚀 Processing request: 'go to google.com and search for playwright automation'
+2025-08-03 10:11:05,240 - INFO - __main__ - 🤖 Generating action plan for: go to google.com and search for playwright automation
+2025-08-03 10:11:07,265 - INFO - __main__ - ✅ Generated 4 actions
+2025-08-03 10:11:07,266 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:11:07,277 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:11:07,282 - INFO - __main__ - ✅ Session ID from response header: 977d034f-08df-4a54-8d9a-164044f7996d
+2025-08-03 10:11:07,283 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:11:07,287 - INFO - __main__ - 🎬 Executing 4 actions via MCP
+2025-08-03 10:11:14,994 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:11:14,996 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'message': "Action failed: page.waitForSelector: Timeout 5000ms exceeded.\nCall log:\n\x1b[2m  - waiting for locator('input[name=\\'q\\']') to be visible\x1b[22m\n", 'current_url': '', 'current_title': '', 'results': []}
+2025-08-03 10:11:15,017 - INFO - __main__ - 📊 API result - Success: False
+2025-08-03 10:11:15,026 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:11:15] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:11:50,983 - INFO - __main__ - 🎯 API executing prompt: complete user journey: login, shop, add to cart, checkout
+2025-08-03 10:11:50,985 - INFO - __main__ - 🚀 Processing request: 'complete user journey: login, shop, add to cart, checkout'
+2025-08-03 10:11:50,985 - INFO - __main__ - 🤖 Generating action plan for: complete user journey: login, shop, add to cart, checkout
+2025-08-03 10:11:55,715 - INFO - __main__ - ✅ Generated 12 actions
+2025-08-03 10:11:55,716 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:11:55,734 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:11:55,735 - INFO - __main__ - ✅ Session ID from response header: c4d0285a-ba0b-473d-942f-b4a455fca559
+2025-08-03 10:11:55,736 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:11:55,739 - INFO - __main__ - 🎬 Executing 12 actions via MCP
+2025-08-03 10:12:11,334 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:12:11,335 - INFO - __main__ - ✅ Request completed successfully in 20350.3ms
+2025-08-03 10:12:11,339 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:12:11,340 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:12:11] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:18:42,325 - INFO - __main__ - 🎯 API executing prompt: navigate to accessories category and take screenshot
+2025-08-03 10:18:42,330 - INFO - __main__ - 🚀 Processing request: 'navigate to accessories category and take screenshot'
+2025-08-03 10:18:42,332 - INFO - __main__ - 🤖 Generating action plan for: navigate to accessories category and take screenshot
+2025-08-03 10:18:44,849 - INFO - __main__ - ✅ Generated 2 actions
+2025-08-03 10:18:44,851 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:18:44,913 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:18:44,924 - INFO - __main__ - ✅ Session ID from response header: 94147118-1582-45be-b591-d85b5981f69c
+2025-08-03 10:18:44,925 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:18:44,926 - INFO - __main__ - 🎬 Executing 2 actions via MCP
+2025-08-03 10:18:50,664 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:18:50,665 - INFO - __main__ - ✅ Request completed successfully in 8334.1ms
+2025-08-03 10:18:50,670 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:18:50,673 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:18:50] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:19:05,171 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password
+2025-08-03 10:19:05,174 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password'
+2025-08-03 10:19:05,175 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password
+2025-08-03 10:19:08,489 - INFO - __main__ - ✅ Generated 7 actions
+2025-08-03 10:19:08,490 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:19:08,514 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:19:08,520 - INFO - __main__ - ✅ Session ID from response header: d0ae0b00-62be-4456-828d-08ccbb6f9870
+2025-08-03 10:19:08,522 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:19:08,523 - INFO - __main__ - 🎬 Executing 7 actions via MCP
+2025-08-03 10:19:14,682 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:19:14,684 - INFO - __main__ - ✅ Request completed successfully in 9509.5ms
+2025-08-03 10:19:14,730 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:19:14,755 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:19:14] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:38:10,454 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:38:10,454 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:38:10,455 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:38:10,544 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 10:38:10,545 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 10:38:10,547 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 10:38:15,437 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:38:15,437 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:38:15,438 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:38:15,475 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 10:38:15,481 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 10:38:36,961 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:38:36] "GET / HTTP/1.1" 200 -
+2025-08-03 10:38:37,319 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:38:37] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:38:51,178 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 10:38:51,314 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123, then add a dress to cart'
+2025-08-03 10:38:51,314 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 10:38:56,623 - INFO - __main__ - ✅ Generated 10 actions
+2025-08-03 10:38:56,624 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:38:56,635 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:38:56,636 - INFO - __main__ - ✅ Session ID from response header: d4c2af11-b461-4ea7-a3dc-6d808eae155f
+2025-08-03 10:38:56,638 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:38:56,639 - INFO - __main__ - 🎬 Executing 10 actions via MCP
+2025-08-03 10:39:08,861 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:39:08,863 - INFO - __main__ - ✅ Request completed successfully in 17549.3ms
+2025-08-03 10:39:08,872 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:39:08,876 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:39:08] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:41:22,755 - INFO - __main__ - 🎯 API executing prompt: add dress to cart
+2025-08-03 10:41:22,759 - INFO - __main__ - 🚀 Processing request: 'add dress to cart'
+2025-08-03 10:41:22,760 - INFO - __main__ - 🤖 Generating action plan for: add dress to cart
+2025-08-03 10:41:24,697 - INFO - __main__ - ✅ Generated 4 actions
+2025-08-03 10:41:24,698 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:41:24,720 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:41:24,723 - INFO - __main__ - ✅ Session ID from response header: 0a82488e-7b29-4e28-be1c-71dd92d6bb71
+2025-08-03 10:41:24,724 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:41:24,726 - INFO - __main__ - 🎬 Executing 4 actions via MCP
+2025-08-03 10:41:27,562 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:41:27,563 - INFO - __main__ - ✅ Request completed successfully in 4804.0ms
+2025-08-03 10:41:27,566 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:41:27,567 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:41:27] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:42:03,375 - INFO - __main__ - 🎯 API executing prompt: login with invalid credentials
+2025-08-03 10:42:03,377 - INFO - __main__ - 🚀 Processing request: 'login with invalid credentials'
+2025-08-03 10:42:03,378 - INFO - __main__ - 🤖 Generating action plan for: login with invalid credentials
+2025-08-03 10:42:06,428 - INFO - __main__ - ✅ Generated 7 actions
+2025-08-03 10:42:06,429 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:42:06,450 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:42:06,451 - INFO - __main__ - ✅ Session ID from response header: 92283d42-92c9-4bb1-974e-a4f9e69f3283
+2025-08-03 10:42:06,457 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:42:06,458 - INFO - __main__ - 🎬 Executing 7 actions via MCP
+2025-08-03 10:42:11,465 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:42:11,465 - INFO - __main__ - ✅ Request completed successfully in 8088.3ms
+2025-08-03 10:42:11,469 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:42:11,470 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:42:11] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:44:14,966 - INFO - __main__ - 🎯 API executing prompt: login with valid credetials
+2025-08-03 10:44:14,968 - INFO - __main__ - 🚀 Processing request: 'login with valid credetials'
+2025-08-03 10:44:14,968 - INFO - __main__ - 🤖 Generating action plan for: login with valid credetials
+2025-08-03 10:44:18,644 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-03 10:44:18,646 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:44:18,664 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:44:18,665 - INFO - __main__ - ✅ Session ID from response header: 9233f454-698d-43f5-870c-3307e7cd6572
+2025-08-03 10:44:18,665 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:44:18,666 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-03 10:44:26,991 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:44:26,992 - INFO - __main__ - ✅ Request completed successfully in 12024.1ms
+2025-08-03 10:44:26,994 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:44:26,995 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:44:26] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:48:22,083 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:48:22,084 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:48:22,084 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:48:22,142 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 10:48:22,236 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 10:48:22,242 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 10:48:24,881 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:48:24,881 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:48:24,882 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:48:24,940 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 10:48:24,948 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 10:48:28,349 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:48:28] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 10:48:28,465 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:48:28] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:48:42,395 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 10:48:42,397 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123, then add a dress to cart'
+2025-08-03 10:48:42,398 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 10:48:47,814 - INFO - __main__ - ✅ Generated 10 actions
+2025-08-03 10:48:47,815 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:48:48,023 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:48:48,024 - INFO - __main__ - ✅ Session ID from response header: dd022523-5aa2-4445-a717-39161911bb61
+2025-08-03 10:48:48,025 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:48:48,026 - INFO - __main__ - 🎬 Executing 10 actions via MCP
+2025-08-03 10:48:59,144 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:48:59,144 - INFO - __main__ - ✅ Request completed successfully in 16747.2ms
+2025-08-03 10:48:59,146 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:48:59,147 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:48:59] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 10:55:56,883 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:55:56,884 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:55:56,884 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:55:56,937 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 10:55:56,937 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 10:55:56,941 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 10:55:58,896 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 10:55:58,896 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 10:55:58,897 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 10:55:58,928 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 10:55:58,934 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 10:56:16,078 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:56:16] "GET / HTTP/1.1" 200 -
+2025-08-03 10:56:16,151 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:56:16] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 10:56:24,116 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password and take screenshot
+2025-08-03 10:56:24,117 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password and take screenshot'
+2025-08-03 10:56:24,118 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password and take screenshot
+2025-08-03 10:56:28,049 - INFO - __main__ - ✅ Generated 6 actions
+2025-08-03 10:56:28,051 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 10:56:28,150 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 10:56:28,151 - INFO - __main__ - ✅ Session ID from response header: 39c825bc-d64d-44bb-96b2-7abb40dce4f2
+2025-08-03 10:56:28,151 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 10:56:28,152 - INFO - __main__ - 🎬 Executing 6 actions via MCP
+2025-08-03 10:56:32,608 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 10:56:32,609 - INFO - __main__ - ✅ Request completed successfully in 8491.4ms
+2025-08-03 10:56:32,615 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 10:56:32,616 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 10:56:32] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 11:09:51,706 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-03 11:09:59,443 - INFO - __main__ - ✅ Gemini configured successfully
+2025-08-03 11:09:59,446 - INFO - __main__ - 🚀 Starting Flask automation server...
+2025-08-03 11:09:59,446 - INFO - __main__ - 🔗 MCP Server: http://localhost:3333
+2025-08-03 11:09:59,447 - INFO - __main__ - 🤖 Gemini: ✅ Configured
+2025-08-03 11:09:59,505 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 11:09:59,505 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 11:09:59,507 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 11:10:01,785 - INFO - __main__ - ✅ Gemini configured successfully
+2025-08-03 11:10:01,788 - INFO - __main__ - 🚀 Starting Flask automation server...
+2025-08-03 11:10:01,788 - INFO - __main__ - 🔗 MCP Server: http://localhost:3333
+2025-08-03 11:10:01,788 - INFO - __main__ - 🤖 Gemini: ✅ Configured
+2025-08-03 11:10:01,819 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 11:10:01,859 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 11:12:27,964 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-08-03 11:12:28,203 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 11:12:30,928 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 11:12:30,929 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 11:12:30,929 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 11:12:30,965 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 11:12:30,970 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 11:12:36,248 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 11:12:36,249 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 11:12:36,249 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 11:12:36,306 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 11:12:36,307 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 11:12:36,309 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 11:12:38,245 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 11:12:38,245 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 11:12:38,246 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 11:12:38,274 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 11:12:38,284 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 11:12:54,139 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:12:54] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 11:12:54,317 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:12:54] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 11:13:09,124 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password and take screenshot
+2025-08-03 11:13:09,218 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password and take screenshot'
+2025-08-03 11:13:09,219 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password and take screenshot
+2025-08-03 11:13:13,113 - INFO - __main__ - ✅ Generated 6 actions
+2025-08-03 11:13:13,113 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 11:13:13,114 - INFO - __main__ - 🎬 Executing 6 actions via MCP
+2025-08-03 11:13:13,118 - INFO - __main__ - 📊 Response status: 404
+2025-08-03 11:13:13,118 - ERROR - __main__ - ❌ MCP execution failed: 404 - <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /execute</pre>
+</body>
+</html>
+
+2025-08-03 11:13:13,119 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'Server error: 404', 'message': '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /execute</pre>\n</body>\n</html>\n'}
+2025-08-03 11:13:13,121 - INFO - __main__ - 📊 API result - Success: False
+2025-08-03 11:13:13,122 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:13:13] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 11:13:56,666 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 11:13:56,667 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 11:13:56,667 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 11:13:56,717 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 11:13:56,719 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 11:13:56,721 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 11:13:58,888 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 11:13:58,889 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 11:13:58,889 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 11:13:58,925 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 11:13:58,931 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 11:14:12,033 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:14:12] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 11:14:12,122 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:14:12] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 11:14:17,552 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password and take screenshot
+2025-08-03 11:14:17,553 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password and take screenshot'
+2025-08-03 11:14:17,554 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password and take screenshot
+2025-08-03 11:14:21,443 - INFO - __main__ - ✅ Generated 6 actions
+2025-08-03 11:14:21,445 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 11:14:21,446 - INFO - __main__ - 🎬 Executing 6 actions via MCP
+2025-08-03 11:14:21,738 - INFO - __main__ - 📊 Response status: 404
+2025-08-03 11:14:21,738 - ERROR - __main__ - ❌ MCP execution failed: 404 - <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /execute</pre>
+</body>
+</html>
+
+2025-08-03 11:14:21,739 - WARNING - __main__ - ⚠️ Request failed - Details: {'success': False, 'error': 'Server error: 404', 'message': '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot POST /execute</pre>\n</body>\n</html>\n'}
+2025-08-03 11:14:21,742 - INFO - __main__ - 📊 API result - Success: False
+2025-08-03 11:14:21,743 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 11:14:21] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 15:40:04,550 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:40:04,571 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:40:04,572 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:40:04,725 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 15:40:04,726 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 15:40:04,730 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 15:40:09,031 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:40:09,031 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:40:09,032 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:40:09,076 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 15:40:09,083 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 15:40:19,467 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:40:19] "GET / HTTP/1.1" 200 -
+2025-08-03 15:40:19,679 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:40:19] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 15:40:19,948 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:40:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-03 15:40:44,901 - INFO - __main__ - 🎯 API executing prompt: login with valid credentials
+2025-08-03 15:40:44,906 - INFO - __main__ - 🚀 Processing request: 'login with valid credentials'
+2025-08-03 15:40:44,907 - INFO - __main__ - 🤖 Generating action plan for: login with valid credentials
+2025-08-03 15:40:49,980 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-03 15:40:49,981 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 15:40:50,254 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 15:40:50,257 - INFO - __main__ - ✅ Session ID from response header: 5dda69ce-a5b8-4314-ae26-b07a487398a6
+2025-08-03 15:40:50,258 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 15:40:50,258 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-03 15:41:03,849 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 15:41:03,851 - INFO - __main__ - ✅ Request completed successfully in 18945.0ms
+2025-08-03 15:41:03,859 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 15:41:03,862 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:41:03] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 15:41:17,507 - INFO - __main__ - 🎯 API executing prompt: add dress to cart
+2025-08-03 15:41:17,510 - INFO - __main__ - 🚀 Processing request: 'add dress to cart'
+2025-08-03 15:41:17,511 - INFO - __main__ - 🤖 Generating action plan for: add dress to cart
+2025-08-03 15:41:19,533 - INFO - __main__ - ✅ Generated 4 actions
+2025-08-03 15:41:19,534 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 15:41:19,563 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 15:41:19,564 - INFO - __main__ - ✅ Session ID from response header: b4bfba11-b654-43da-9760-0aa1e57c2e35
+2025-08-03 15:41:19,565 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 15:41:19,566 - INFO - __main__ - 🎬 Executing 4 actions via MCP
+2025-08-03 15:41:22,547 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 15:41:22,548 - INFO - __main__ - ✅ Request completed successfully in 5037.2ms
+2025-08-03 15:41:22,551 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 15:41:22,552 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:41:22] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 15:44:16,864 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:44:16,866 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:44:16,867 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:44:17,000 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 15:44:17,001 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 15:44:17,005 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 15:44:19,654 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:44:19,655 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:44:19,655 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:44:19,691 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 15:44:19,696 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 15:44:25,394 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:44:25] "GET / HTTP/1.1" 200 -
+2025-08-03 15:44:25,493 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:44:25] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 15:44:32,997 - INFO - __main__ - 🎯 API executing prompt: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 15:44:33,002 - INFO - __main__ - 🚀 Processing request: 'login with admin@styleshop.com and admin123, then add a dress to cart'
+2025-08-03 15:44:33,005 - INFO - __main__ - 🤖 Generating action plan for: login with admin@styleshop.com and admin123, then add a dress to cart
+2025-08-03 15:44:38,444 - INFO - __main__ - ✅ Generated 10 actions
+2025-08-03 15:44:38,446 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 15:44:38,466 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 15:44:38,469 - INFO - __main__ - ✅ Session ID from response header: fd9ae248-9229-4459-93f1-1ad738a4b451
+2025-08-03 15:44:38,473 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 15:44:38,480 - INFO - __main__ - 🎬 Executing 10 actions via MCP
+2025-08-03 15:44:48,321 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 15:44:48,322 - INFO - __main__ - ✅ Request completed successfully in 15320.2ms
+2025-08-03 15:44:48,325 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 15:44:48,326 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:44:48] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 15:50:09,827 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:50:09,829 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:50:09,829 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:50:09,910 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 15:50:09,911 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 15:50:09,913 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 15:50:12,872 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:50:12,873 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:50:12,874 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:50:12,908 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 15:50:12,913 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 15:50:18,295 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:50:18] "GET / HTTP/1.1" 200 -
+2025-08-03 15:50:18,381 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:50:18] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 15:50:41,820 - INFO - __main__ - 🎯 API executing prompt: login with valid credentials
+2025-08-03 15:50:41,825 - INFO - __main__ - 🚀 Processing request: 'login with valid credentials'
+2025-08-03 15:50:41,826 - INFO - __main__ - 🤖 Generating action plan for: login with valid credentials
+2025-08-03 15:50:46,880 - INFO - __main__ - ✅ Generated 9 actions
+2025-08-03 15:50:46,881 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 15:50:47,108 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 15:50:47,109 - INFO - __main__ - ✅ Session ID from response header: c182c6b1-04d4-40f4-aeaa-7f8ccfdaa12c
+2025-08-03 15:50:47,110 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 15:50:47,110 - INFO - __main__ - 🎬 Executing 9 actions via MCP
+2025-08-03 15:50:58,064 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 15:50:58,065 - INFO - __main__ - ✅ Request completed successfully in 16239.6ms
+2025-08-03 15:50:58,068 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 15:50:58,069 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:50:58] "POST /api/execute HTTP/1.1" 200 -
+2025-08-03 15:55:30,304 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:55:30,304 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:55:30,304 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:55:30,359 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.108:5000
+2025-08-03 15:55:30,360 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-03 15:55:30,362 - INFO - werkzeug -  * Restarting with stat
+2025-08-03 15:55:34,250 - INFO - __main__ - 🚀 Starting Flask application...
+2025-08-03 15:55:34,250 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-03 15:55:34,251 - INFO - __main__ - 🌐 Starting Flask server on http://localhost:5000
+2025-08-03 15:55:34,284 - WARNING - werkzeug -  * Debugger is active!
+2025-08-03 15:55:34,289 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-03 15:55:38,920 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:55:38] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-03 15:55:39,152 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:55:39] "GET /api/health HTTP/1.1" 200 -
+2025-08-03 15:55:45,127 - INFO - __main__ - 🎯 API executing prompt: test login with wrong password and take screenshot
+2025-08-03 15:55:45,129 - INFO - __main__ - 🚀 Processing request: 'test login with wrong password and take screenshot'
+2025-08-03 15:55:45,130 - INFO - __main__ - 🤖 Generating action plan for: test login with wrong password and take screenshot
+2025-08-03 15:55:49,024 - INFO - __main__ - ✅ Generated 6 actions
+2025-08-03 15:55:49,027 - INFO - __main__ - 🔗 Initializing MCP session...
+2025-08-03 15:55:49,128 - INFO - __main__ - 📊 Initialize response status: 200
+2025-08-03 15:55:49,129 - INFO - __main__ - ✅ Session ID from response header: 3006201c-8615-4723-ae0f-b29ac8801187
+2025-08-03 15:55:49,130 - INFO - __main__ - ✅ MCP Client session created successfully
+2025-08-03 15:55:49,131 - INFO - __main__ - 🎬 Executing 6 actions via MCP
+2025-08-03 15:55:54,948 - INFO - __main__ - 📊 Response status: 200
+2025-08-03 15:55:54,950 - INFO - __main__ - ✅ Request completed successfully in 9821.1ms
+2025-08-03 15:55:54,954 - INFO - __main__ - 📊 API result - Success: True
+2025-08-03 15:55:54,955 - INFO - werkzeug - 127.0.0.1 - - [03/Aug/2025 15:55:54] "POST /api/execute HTTP/1.1" 200 -

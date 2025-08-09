@@ -1,0 +1,22 @@
+{
+    "jsonrpc": "2.0",
+    "id": "1",
+    "method": "execute",
+    "params": {
+        "actions": [
+            {
+                "action": "navigate_to_page",
+                "url": "https://google.com"
+            },
+            {
+                "action": "type_text",
+                "selector": "input[name='q']",
+                "text": "sasken"
+            },
+            {
+                "action": "click_element",
+                "selector": "input[type='submit']"
+            }
+        ]
+    }
+}

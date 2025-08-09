@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Web Test Dashboard - Enhanced</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .test-panel {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid #e9ecef;
+        }
+
+        .history-panel {
+            background: #f1f3f4;
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid #e9ecef;
+        }
+
+        .panel-title {
+            font-size: 1.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+
+        .server-status {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-left: 4px solid #3498db;
+            grid-column: 1 / -1;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .test-input {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #e1e8ed;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .test-input:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.3);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(149, 165, 166, 0.3);
+        }
+
+        .btn-success {
+            background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+            color: white;
+        }
+
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(46, 204, 113, 0.3);
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+        }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.3);
+        }
+
+        .example-commands {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .example-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 10px;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .example-card:hover {
+            background: #e9ecef;
+            transform: translateY(-1px);
+        }
+
+        .example-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .example-command {
+            font-family: 'Courier New', monospace;
+            background: #f8f9fa;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #e74c3c;
+            border-left: 3px solid #3498db;
+        }
+
+        .test-history {
+            max-height: 600px;
+            overflow-y: auto;
+            border: 1px solid #e9ecef;
+            border-radius: 10px;
+            background: white;
+        }
+
+        .history-item {
+            border-bottom: 1px solid #e9ecef;
+            padding: 20px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .history-item:hover {
+            background: #f8f9fa;
+        }
+
+        .history-item:last-child {
+            border-bottom: none;
+        }
+
+        .history-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .history-command {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .history-time {
+            font-size: 12px;
+            color: #7f8c8d;
+        }
+
+        .history-status {
+            padding: 4px 8px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .status-success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .history-summary {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .screenshot-container {
+            text-align: center;
+            margin-top: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+
+        .screenshot-label {
+            font-size: 12px;
+            color: #6c757d;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .screenshot-thumbnail {
+            max-width: 100%;
+            max-height: 200px;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 2px solid #e9ecef;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .screenshot-thumbnail:hover {
+            transform: scale(1.05);
+            border-color: #3498db;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .current-result {
+            margin-top: 30px;
+            display: none;
+        }
+
+        .result-box {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 25px;
+            border-radius: 12px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .result-box.success {
+            background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+        }
+
+        .result-box.error {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+        }
+
+        .result-screenshot-section {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            color: #7f8c8d;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #ecf0f1;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 15px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .status-online {
+            background: #27ae60;
+        }
+
+        .status-offline {
+            background: #e74c3c;
+        }
+
+        /* Modal for full-size screenshots */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .modal-content {
+            margin: 5% auto;
+            display: block;
+            width: 90%;
+            max-width: 1200px;
+            max-height: 85%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .modal-close:hover {
+            color: #3498db;
+            transform: scale(1.1);
+        }
+
+        .modal-info {
+            position: absolute;
+            top: 15px;
+            left: 35px;
+            color: #f1f1f1;
+            font-size: 14px;
+            z-index: 1001;
+        }
+
+        .history-empty {
+            text-align: center;
+            padding: 40px 20px;
+            color: #7f8c8d;
+        }
+
+        .screenshot-error {
+            text-align: center;
+            padding: 20px;
+            color: #e74c3c;
+            font-size: 12px;
+            font-style: italic;
+        }
+
+        @media (max-width: 1024px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-content {
+                width: 95%;
+                max-height: 80%;
+            }
+
+            .modal-close {
+                top: 10px;
+                right: 20px;
+                font-size: 30px;
+            }
+
+            .modal-info {
+                top: 10px;
+                left: 20px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🧠 AI Web Test Dashboard</h1>
+            <p>Natural Language Browser Automation with Test History & Screenshots</p>
+        </header>
+
+        <main class="main-content">
+            <div class="server-status">
+                <h3>🖥️ Server Status</h3>
+                <p id="serverStatus">
+                    <span class="status-indicator status-offline"></span>
+                    Checking server connection...
+                </p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Test Execution Panel -->
+                <div class="test-panel">
+                    <h2 class="panel-title">🎯 Execute New Test</h2>
+
+                    <div class="input-group">
+                        <label for="testCommand">Enter your test command:</label>
+                        <textarea id="testCommand" class="test-input"
+                            placeholder="Example: Login with valid credentials and add a dress to cart&#10;Example: Navigate to google.com and search for playwright"></textarea>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="btn btn-primary" onclick="runTest()">
+                            ▶️ Run Test
+                        </button>
+                        <button class="btn btn-secondary" onclick="clearCurrentResult()">
+                            🗑️ Clear Result
+                        </button>
+                        <button class="btn btn-success" onclick="checkServerHealth()">
+                            🔄 Check Server
+                        </button>
+                    </div>
+
+                    <h3 style="margin: 25px 0 15px 0; color: #2c3e50; font-size: 1.2em;">💡 Quick Examples</h3>
+                    <div class="example-commands">
+                        <div class="example-card"
+                            onclick="useExample('login with admin@styleshop.com and admin123, then add a dress to cart')">
+                            <div class="example-title">🔐 Complete Shopping Flow</div>
+                            <div class="example-command">login with admin@styleshop.com and admin123, then add a dress
+                                to cart</div>
+                        </div>
+
+                        <div class="example-card"
+                            onclick="useExample('test login with wrong password and take screenshot')">
+                            <div class="example-title">❌ Invalid Login Test</div>
+                            <div class="example-command">test login with wrong password and take screenshot</div>
+                        </div>
+
+                        <div class="example-card"
+                            onclick="useExample('navigate to accessories category, add item to cart, then go to cart page')">
+                            <div class="example-title">🛒 Cart Functionality Test</div>
+                            <div class="example-command">navigate to accessories category, add item to cart, then go to
+                                cart page</div>
+                        </div>
+
+                        <div class="example-card"
+                            onclick="useExample('go to google.com and search for playwright automation')">
+                            <div class="example-title">🌐 External Site Test</div>
+                            <div class="example-command">go to google.com and search for playwright automation</div>
+                        </div>
+                    </div>
+
+                    <!-- Current Test Result -->
+                    <div class="current-result" id="currentResult">
+                        <h3 style="margin-bottom: 15px; color: #2c3e50;">📊 Current Test Result</h3>
+                        <div class="result-box" id="resultBox"></div>
+                        <div id="currentScreenshotContainer"></div>
+                    </div>
+                </div>
+
+                <!-- Test History Panel -->
+                <div class="history-panel">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <h2 class="panel-title" style="margin: 0;">📚 Test History</h2>
+                        <button class="btn btn-danger" onclick="clearHistory()"
+                            style="padding: 8px 16px; font-size: 12px;">
+                            🗑️ Clear All
+                        </button>
+                    </div>
+
+                    <div class="test-history" id="testHistory">
+                        <div class="history-empty">
+                            <p>No tests executed yet.</p>
+                            <p style="margin-top: 10px; font-size: 14px;">Run your first test to see results here!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Screenshot Modal -->
+    <div id="screenshotModal" class="modal">
+        <div class="modal-info">Click outside image or X to close</div>
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalScreenshot">
+    </div>
+
+    <script>
+        let isRunning = false;
+        let testHistory = [];
+
+        // Load history from localStorage on page load
+        document.addEventListener('DOMContentLoaded', function () {
+            loadTestHistory();
+            displayTestHistory();
+            checkServerHealth();
+        });
+
+        function loadTestHistory() {
+            const saved = localStorage.getItem('aiTestHistory');
+            if (saved) {
+                testHistory = JSON.parse(saved);
+            }
+        }
+
+        function saveTestHistory() {
+            localStorage.setItem('aiTestHistory', JSON.stringify(testHistory));
+        }
+
+        async function checkServerHealth() {
+            const statusElement = document.getElementById('serverStatus');
+
+            try {
+                statusElement.innerHTML = '<span class="status-indicator status-offline"></span>Checking server...';
+
+                const response = await fetch('http://localhost:5000/api/health');
+                const data = await response.json();
+
+                if (response.ok && data.api_server === 'running' && data.orchestrator === 'initialized' && data.mcp_server === 'online') {
+                    statusElement.innerHTML = '<span class="status-indicator status-online"></span>Server is healthy and ready! ✅';
+                } else {
+                    let errorMessage = 'Server is offline or not fully initialized. ';
+                    if (data.api_server !== 'running') errorMessage += 'Flask API server not running. ';
+                    if (data.orchestrator !== 'initialized') errorMessage += 'Orchestrator not initialized (check GEMINI_API_KEY). ';
+                    if (data.mcp_server !== 'online') errorMessage += 'MCP server offline. ';
+                    errorMessage += 'Please check console for details.';
+
+                    statusElement.innerHTML = `<span class="status-indicator status-offline"></span>${errorMessage}`;
+                    console.error('Health check failed:', data);
+                }
+            } catch (error) {
+                statusElement.innerHTML = '<span class="status-indicator status-offline"></span>Network Error: Could not reach Flask server. Ensure `updated.py` is running on port 5000.';
+                console.error('Health check failed:', error);
+            }
+        }
+
+        function useExample(command) {
+            document.getElementById('testCommand').value = command;
+            document.getElementById('testCommand').focus();
+        }
+
+        async function runTest() {
+            if (isRunning) return;
+
+            const command = document.getElementById('testCommand').value.trim();
+            if (!command) {
+                alert('Please enter a test command first!');
+                return;
+            }
+
+            isRunning = true;
+            showLoading();
+
+            const startTime = Date.now();
+
+            try {
+                console.log('Sending test command:', command);
+
+                const response = await fetch('http://localhost:5000/api/execute', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ prompt: command })
+                });
+
+                if (!response.ok) {
+                    const errorData = await response.json().catch(() => ({}));
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}. Details: ${errorData.error || 'No further details.'}`);
+                }
+
+                const result = await response.json();
+                const endTime = Date.now();
+
+                // Add to history
+                const historyItem = {
+                    id: Date.now(),
+                    command: command,
+                    timestamp: new Date().toISOString(),
+                    result: result,
+                    executionTime: endTime - startTime,
+                    success: result.success
+                };
+
+                testHistory.unshift(historyItem); // Add to beginning
+                saveTestHistory();
+
+                displayResult(result, command);
+                displayTestHistory();
+
+            } catch (error) {
+                console.error('Test execution failed:', error);
+
+                // Add failed test to history
+                const historyItem = {
+                    id: Date.now(),
+                    command: command,
+                    timestamp: new Date().toISOString(),
+                    result: { success: false, error: error.message },
+                    executionTime: Date.now() - startTime,
+                    success: false
+                };
+
+                testHistory.unshift(historyItem);
+                saveTestHistory();
+
+                displayError('Test Execution Error', `Failed to execute test via Flask backend: ${error.message}\n\nPlease ensure:\n1. The Flask server (updated.py) is running on http://localhost:5000.\n2. The MCP server (mcp_server.js) is running on http://localhost:3333.\n3. Your GEMINI_API_KEY is correctly set in the environment where updated.py is run.`);
+                displayTestHistory();
+            } finally {
+                isRunning = false;
+            }
+        }
+
+        function showLoading() {
+            const resultSection = document.getElementById('currentResult');
+            const resultBox = document.getElementById('resultBox');
+            const screenshotContainer = document.getElementById('currentScreenshotContainer');
+
+            resultSection.style.display = 'block';
+            resultBox.className = 'result-box';
+            screenshotContainer.innerHTML = '';
+            resultBox.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <div>
+                        <div>🤖 AI is analyzing your request...</div>
+                        <div style="margin-top: 10px; opacity: 0.7;">This may take 10-30 seconds</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function displayResult(result, command) {
+            const resultBox = document.getElementById('resultBox');
+            const screenshotContainer = document.getElementById('currentScreenshotContainer');
+
+            if (result.success) {
+                resultBox.className = 'result-box success';
+                resultBox.innerHTML = `✅ Test Completed Successfully!
+
+📝 Command: ${command}
+
+📊 Summary: ${result.summary || 'No summary provided.'}
+⏱️ Execution Time: ${(result.execution_time_ms / 1000).toFixed(1)}s
+
+${result.screenshot_path ? `📸 Screenshot captured and saved` : '📸 No screenshot captured'}
+
+<details>
+    <summary>Full Response Details</summary>
+    <pre>${JSON.stringify(result, null, 2)}</pre>
+</details>
+`;
+            } else {
+                resultBox.className = 'result-box error';
+                resultBox.innerHTML = `❌ Test Failed
+
+📝 Command: ${command}
+
+🔍 Error Details:
+${result.error || 'Unknown Error'}
+${result.details ? '\nDetails: ' + result.details : ''}
+
+<details>
+    <summary>Full Response Details</summary>
+    <pre>${JSON.stringify(result, null, 2)}</pre>
+</details>
+
+💡 Common Solutions:
+• Make sure GEMINI_API_KEY environment variable is set for the Python Flask app.
+• Verify the MCP server is running on port 3333.
+• Check that Python dependencies (like aiohttp, google-generativeai) are installed.
+• Try a simpler command first.`;
+            }
+
+            // Display screenshot if available
+            displayScreenshot(result.screenshot_path, screenshotContainer, 'Current Test Screenshot');
+        }
+
+        function displayError(title, message) {
+            const resultSection = document.getElementById('currentResult');
+            const resultBox = document.getElementById('resultBox');
+            const screenshotContainer = document.getElementById('currentScreenshotContainer');
+
+            resultSection.style.display = 'block';
+            resultBox.className = 'result-box error';
+            screenshotContainer.innerHTML = '';
+            resultBox.innerHTML = `❌ ${title}
+
+${message}`;
+        }
+
+        function displayScreenshot(screenshotPath, container, label = 'Screenshot') {
+            if (!screenshotPath || !container) return;
+
+            // Try multiple possible screenshot URLs
+            const possibleUrls = [
+                `http://localhost:3333/${screenshotPath}`,
+                `http://localhost:3333/screenshots/${screenshotPath}`,
+                screenshotPath.startsWith('http') ? screenshotPath : `http://localhost:5000/${screenshotPath}`
+            ];
+
+            const screenshotHtml = `
+                <div class="screenshot-container">
+                    <div class="screenshot-label">📸 ${label}</div>
+                    <img id="screenshot-${Date.now()}" 
+                         class="screenshot-thumbnail" 
+                         alt="${label}"
+                         onclick="showScreenshot(this.src)"
+                         style="cursor: pointer;"
+                    />
+                    <div class="screenshot-error" id="error-${Date.now()}" style="display: none;">
+                        Screenshot could not be loaded. Server may be offline or screenshot path is invalid.
+                    </div>
+                </div>
+            `;
+
+            container.innerHTML = screenshotHtml;
+
+            const img = container.querySelector('.screenshot-thumbnail');
+            const errorDiv = container.querySelector('.screenshot-error');
+
+            // Try loading screenshots from different URLs
+            tryLoadScreenshot(img, errorDiv, possibleUrls, 0);
+        }
+
+        function tryLoadScreenshot(img, errorDiv, urls, index) {
+            if (index >= urls.length) {
+                img.style.display = 'none';
+                errorDiv.style.display = 'block';
+                return;
+            }
+
+            img.onload = function () {
+                img.style.display = 'block';
+                errorDiv.style.display = 'none';
+            };
+
+            img.onerror = function () {
+                console.log(`Failed to load screenshot from: ${urls[index]}`);
+                tryLoadScreenshot(img, errorDiv, urls, index + 1);
+            };
+
+            img.src = urls[index];
+        }
+
+        function displayTestHistory() {
+            const historyContainer = document.getElementById('testHistory');
+
+            if (testHistory.length === 0) {
+                historyContainer.innerHTML = `
+                    <div class="history-empty">
+                        <p>No tests executed yet.</p>
+                        <p style="margin-top: 10px; font-size: 14px;">Run your first test to see results here!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            historyContainer.innerHTML = testHistory.map(item => {
+                const date = new Date(item.timestamp);
+                const timeStr = date.toLocaleString();
+
+                let screenshotHtml = '';
+                if (item.result.screenshot_path) {
+                    const screenshotId = `hist-screenshot-${item.id}`;
+                    const errorId = `hist-error-${item.id}`;
+
+                    screenshotHtml = `
+                        <div class="screenshot-container">
+                            <div class="screenshot-label">📸 Test Screenshot</div>
+                            <img id="${screenshotId}" 
+                                 class="screenshot-thumbnail" 
+                                 alt="Test Screenshot"
+                                 onclick="showScreenshot(this.src)"
+                                 style="cursor: pointer;"
+                            />
+                            <div class="screenshot-error" id="${errorId}" style="display: none;">
+                                Screenshot could not be loaded
+                            </div>
+                        </div>
+                    `;
+                }
+
+                const historyHtml = `
+                    <div class="history-item" onclick="showHistoryDetails(${item.id})">
+                        <div class="history-header">
+                            <div class="history-command">${item.command}</div>
+                            <div class="history-time">${timeStr}</div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <div class="history-status ${item.success ? 'status-success' : 'status-error'}">
+                                ${item.success ? '✅ Success' : '❌ Failed'}
+                            </div>
+                            <div style="font-size: 12px; color: #7f8c8d;">
+                                ⏱️ ${(item.executionTime / 1000).toFixed(1)}s
+                            </div>
+                        </div>
+                        <div class="history-summary">
+                            ${item.success ?
+                        (item.result.summary || 'Test completed successfully') :
+                        (item.result.error || 'Test failed')
+                    }
+                        </div>
+                        ${screenshotHtml}
+                    </div>
+                `;
+
+                return historyHtml;
+            }).join('');
+
+            // Load screenshots after HTML is inserted
+            setTimeout(() => {
+                testHistory.forEach(item => {
+                    if (item.result.screenshot_path) {
+                        const img = document.getElementById(`hist-screenshot-${item.id}`);
+                        const errorDiv = document.getElementById(`hist-error-${item.id}`);
+
+                        if (img && errorDiv) {
+                            const possibleUrls = [
+                                `http://localhost:3333/${item.result.screenshot_path}`,
+                                `http://localhost:3333/screenshots/${item.result.screenshot_path}`,
+                                item.result.screenshot_path.startsWith('http') ? item.result.screenshot_path : `http://localhost:5000/${item.result.screenshot_path}`
+                            ];
+                            tryLoadScreenshot(img, errorDiv, possibleUrls, 0);
+                        }
+                    }
+                });
+            }, 100);
+        }
+
+        function showHistoryDetails(itemId) {
+            const item = testHistory.find(h => h.id === itemId);
+            if (item) {
+                displayResult(item.result, item.command);
+            }
+        }
+
+        function showScreenshot(imageSrc) {
+            const modal = document.getElementById('screenshotModal');
+            const modalImg = document.getElementById('modalScreenshot');
+            modal.style.display = 'block';
+            modalImg.src = imageSrc;
+
+            // Prevent body scrolling when modal is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeScreenshotModal() {
+            const modal = document.getElementById('screenshotModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function clearCurrentResult() {
+            const resultSection = document.getElementById('currentResult');
+            const screenshotContainer = document.getElementById('currentScreenshotContainer');
+            resultSection.style.display = 'none';
+            screenshotContainer.innerHTML = '';
+        }
+
+        function clearHistory() {
+            if (confirm('Are you sure you want to clear all test history? This cannot be undone.')) {
+                testHistory = [];
+                saveTestHistory();
+                displayTestHistory();
+            }
+        }
+
+        // Modal close functionality
+        document.querySelector('.modal-close').onclick = closeScreenshotModal;
+
+        window.onclick = function (event) {
+            const modal = document.getElementById('screenshotModal');
+            if (event.target === modal) {
+                closeScreenshotModal();
+            }
+        }
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', function (e) {
+            // Escape key closes modal
+            if (e.key === 'Escape') {
+                closeScreenshotModal();
+            }
+        });
+
+        // Allow Enter key to submit (with Ctrl+Enter for new line)
+        document.getElementById('testCommand').addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' && !e.shiftKey && !e.ctrlKey) {
+                e.preventDefault();
+                runTest();
+            }
+        });
+
+        // Auto-refresh screenshots every 30 seconds if they failed to load initially
+        setInterval(() => {
+            const failedImages = document.querySelectorAll('.screenshot-thumbnail[src=""], .screenshot-thumbnail:not([src])');
+            failedImages.forEach(img => {
+                const container = img.closest('.screenshot-container');
+                if (container) {
+                    const errorDiv = container.querySelector('.screenshot-error');
+                    if (errorDiv && errorDiv.style.display !== 'none') {
+                        // Try to reload the image
+                        const screenshotPath = img.alt.includes('Current') ?
+                            document.getElementById('resultBox').textContent.match(/screenshot_path.*?([^\s,}]+)/)?.[1] :
+                            null;
+
+                        if (screenshotPath) {
+                            const possibleUrls = [
+                                `http://localhost:3333/${screenshotPath}`,
+                                `http://localhost:3333/screenshots/${screenshotPath}`,
+                                screenshotPath.startsWith('http') ? screenshotPath : `http://localhost:5000/${screenshotPath}`
+                            ];
+                            tryLoadScreenshot(img, errorDiv, possibleUrls, 0);
+                        }
+                    }
+                }
+            });
+        }, 30000);
+    </script>
+</body>
+
+</html>

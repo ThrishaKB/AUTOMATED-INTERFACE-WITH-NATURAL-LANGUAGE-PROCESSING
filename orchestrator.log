@@ -1,0 +1,297 @@
+2025-07-31 23:19:56,349 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:19:56,384 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:19:56,389 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:20:05,715 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\app.py', reloading
+2025-07-31 23:21:07,305 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:21:07,365 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:21:07,381 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:21:07,387 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:21:09,613 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:21:09,654 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:21:09,661 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:21:22,459 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:21:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:21:22,696 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:21:22] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:21:30,696 - INFO - orchestrator - 🚀 Processing request: 'test login with wrong password'
+2025-07-31 23:21:32,932 - INFO - orchestrator - ✅ Request completed in 2236.4ms
+2025-07-31 23:21:32,935 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:21:32] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:23:18,005 - INFO - orchestrator - 🚀 Processing request: 'go to google.com and search for playwright automation'
+2025-07-31 23:23:18,371 - ERROR - orchestrator - ❌ Request processing failed: Event loop is closed
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 170, in process_request
+    response = await self.chat.send_message_async(user_request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 707, in send_message_async
+    response = await self.model.generate_content_async(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 385, in generate_content_async
+    response = await self._async_client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\async_client.py", line 440, in generate_content
+    response = await rpc(
+               ^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 231, in retry_wrapped_func
+    return await retry_target(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 163, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 158, in retry_target
+    return await target()
+                 ~~~~~~^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\grpc_helpers_async.py", line 165, in error_remapped_callable
+    call = callable_(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_channel.py", line 163, in __call__
+    call = InterceptedUnaryUnaryCall(
+        self._interceptors,
+    ...<9 lines>...
+        self._loop,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_interceptor.py", line 636, in __init__
+    interceptors_task = loop.create_task(
+        self._invoke(
+    ...<9 lines>...
+        )
+    )
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 466, in create_task
+    self._check_closed()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 556, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+2025-07-31 23:23:18,383 - INFO - orchestrator - ✅ Request completed in 378.9ms
+2025-07-31 23:23:18,386 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:23:18] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:23:26,149 - INFO - orchestrator - 🚀 Processing request: 'test login with wrong password'
+2025-07-31 23:23:26,159 - ERROR - orchestrator - ❌ Request processing failed: Event loop is closed
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 170, in process_request
+    response = await self.chat.send_message_async(user_request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 707, in send_message_async
+    response = await self.model.generate_content_async(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 385, in generate_content_async
+    response = await self._async_client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\async_client.py", line 440, in generate_content
+    response = await rpc(
+               ^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 231, in retry_wrapped_func
+    return await retry_target(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 163, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 158, in retry_target
+    return await target()
+                 ~~~~~~^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\grpc_helpers_async.py", line 165, in error_remapped_callable
+    call = callable_(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_channel.py", line 163, in __call__
+    call = InterceptedUnaryUnaryCall(
+        self._interceptors,
+    ...<9 lines>...
+        self._loop,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_interceptor.py", line 636, in __init__
+    interceptors_task = loop.create_task(
+        self._invoke(
+    ...<9 lines>...
+        )
+    )
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 466, in create_task
+    self._check_closed()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 556, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+2025-07-31 23:23:26,201 - INFO - orchestrator - ✅ Request completed in 51.7ms
+2025-07-31 23:23:26,203 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:23:26] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:23:34,621 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:23:34,630 - ERROR - orchestrator - ❌ Request processing failed: Event loop is closed
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 170, in process_request
+    response = await self.chat.send_message_async(user_request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 707, in send_message_async
+    response = await self.model.generate_content_async(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\generative_models.py", line 385, in generate_content_async
+    response = await self._async_client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\async_client.py", line 440, in generate_content
+    response = await rpc(
+               ^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 231, in retry_wrapped_func
+    return await retry_target(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 163, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\retry\retry_unary_async.py", line 158, in retry_target
+    return await target()
+                 ~~~~~~^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\api_core\grpc_helpers_async.py", line 165, in error_remapped_callable
+    call = callable_(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_channel.py", line 163, in __call__
+    call = InterceptedUnaryUnaryCall(
+        self._interceptors,
+    ...<9 lines>...
+        self._loop,
+    )
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\grpc\aio\_interceptor.py", line 636, in __init__
+    interceptors_task = loop.create_task(
+        self._invoke(
+    ...<9 lines>...
+        )
+    )
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 466, in create_task
+    self._check_closed()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 556, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+2025-07-31 23:23:34,642 - INFO - orchestrator - ✅ Request completed in 20.5ms
+2025-07-31 23:23:34,645 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:23:34] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:24:01,051 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:24:01,198 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:24:01,198 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:24:01,202 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:24:03,843 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:24:03,882 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:24:04,361 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:24:05,018 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:24:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:24:05,109 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:24:05] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:24:10,191 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:24:13,498 - ERROR - orchestrator - ❌ Request processing failed: Could not convert `part.function_call` to text.
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 174, in process_request
+    final_response = response.text
+                     ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\types\generation_types.py", line 536, in text
+    raise ValueError(f"Could not convert `part.{part_type}` to text.")
+ValueError: Could not convert `part.function_call` to text.
+
+2025-07-31 23:24:13,499 - INFO - orchestrator - ✅ Request completed in 3308.5ms
+2025-07-31 23:24:13,501 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:24:13] "POST /api/execute HTTP/1.1" 200 -
+2025-07-31 23:27:46,473 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:27:46,558 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-07-31 23:27:46,559 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-31 23:27:46,563 - INFO - werkzeug -  * Restarting with stat
+2025-07-31 23:27:49,537 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-07-31 23:27:49,599 - WARNING - werkzeug -  * Debugger is active!
+2025-07-31 23:27:49,616 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-07-31 23:27:53,928 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:27:53] "[36mGET / HTTP/1.1[0m" 304 -
+2025-07-31 23:27:54,619 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:27:54] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:28:02,919 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:28:02] "GET /api/health HTTP/1.1" 200 -
+2025-07-31 23:28:10,294 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-07-31 23:28:13,254 - ERROR - orchestrator - ❌ Request processing failed: Could not convert `part.function_call` to text.
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 174, in process_request
+    final_response = response.text
+                     ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\types\generation_types.py", line 536, in text
+    raise ValueError(f"Could not convert `part.{part_type}` to text.")
+ValueError: Could not convert `part.function_call` to text.
+
+2025-07-31 23:28:13,255 - INFO - orchestrator - ✅ Request completed in 2960.6ms
+2025-07-31 23:28:13,257 - INFO - werkzeug - 127.0.0.1 - - [31/Jul/2025 23:28:13] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 08:19:26,051 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:19:26,182 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.106:5000
+2025-08-01 08:19:26,284 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-08-01 08:19:26,290 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 08:19:28,493 - INFO - __main__ - ✅ Orchestrator initialized successfully.
+2025-08-01 08:19:28,544 - WARNING - werkzeug -  * Debugger is active!
+2025-08-01 08:19:28,613 - INFO - werkzeug -  * Debugger PIN: 125-411-107
+2025-08-01 08:19:36,672 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:36] "GET / HTTP/1.1" 200 -
+2025-08-01 08:19:37,660 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-01 08:19:37,973 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:37] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 08:19:44,862 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:44] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-01 08:19:44,892 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:44] "GET /api/health HTTP/1.1" 200 -
+2025-08-01 08:19:50,167 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:50] "OPTIONS /api/execute HTTP/1.1" 200 -
+2025-08-01 08:19:50,427 - INFO - orchestrator - 🚀 Processing request: 'login with admin@styleshop.com and admin123'
+2025-08-01 08:19:53,407 - ERROR - orchestrator - ❌ Request processing failed: Could not convert `part.function_call` to text.
+Traceback (most recent call last):
+  File "D:\playwright-mcp-automation\orchestrator.py", line 174, in process_request
+    final_response = response.text
+                     ^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\google\generativeai\types\generation_types.py", line 536, in text
+    raise ValueError(f"Could not convert `part.{part_type}` to text.")
+ValueError: Could not convert `part.function_call` to text.
+
+2025-08-01 08:19:53,408 - INFO - orchestrator - ✅ Request completed in 2981.4ms
+2025-08-01 08:19:53,410 - INFO - werkzeug - 127.0.0.1 - - [01/Aug/2025 08:19:53] "POST /api/execute HTTP/1.1" 200 -
+2025-08-01 08:24:29,740 - INFO - werkzeug -  * Detected change in 'D:\\playwright-mcp-automation\\orchestrator.py', reloading
+2025-08-01 08:24:32,927 - INFO - werkzeug -  * Restarting with stat
+2025-08-01 08:24:40,937 - INFO - werkzeug -  * Restarting with stat
